@@ -18,7 +18,7 @@ Output: 5.4300e+00
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-27T17:52:59.287Z  
+**Submitted:** 2026-11-27T17:53:03.620Z  
 
 ```java
 import java.util.Scanner;
